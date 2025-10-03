@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Engraçada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>😂 Bem-vindo à minha página engraçada!</h1>
+  <p>Essa é a atividade de Git com tema divertido</p>
+
+  <button onclick="mostrarPiada()">Clique para uma piada</button>
+  <p id="piada"></p>
+
+  <script>
+    function mostrarPiada() {
+      const piadas = [
+        "Por que o computador foi ao médico? Porque pegou um vírus!",
+        "Qual é o café favorito dos programadores? Java!",
+        "O que o código disse para o bug? 'Você não me quebra, eu te corrijo!'"
+      ];
+      const aleatorio = Math.floor(Math.random() * piadas.length);
+      document.getElementById("piada").innerText = piadas[aleatorio];
+    }
+  </script>
+</body>
+</html>
